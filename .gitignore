@@ -20,3 +20,8 @@ Thumbs.db
 # IDE
 .vscode/
 .idea/
+
+# Local data (download via VitalDB at runtime)
+data/*
+!data/.gitkeep
+Dataset/
